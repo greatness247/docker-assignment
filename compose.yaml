@@ -1,0 +1,15 @@
+
+services:
+  love-calculator:
+    build: .
+    container_name: love-calculator
+    ports:
+      - "8081:5000"
+    restart: unless-stopped
+    volumes:
+      - love-data:/app/data
+
+volumes:
+  love-data:
+
+
